@@ -1,4 +1,5 @@
 ### Configuration
+**Please note this project targets Framework 4.7.2 due to the usage of the latest AutoFac libraries
 1. Clone the branch to your local machine 
 2. Ensure that all nuget packages have resolved.
 3. Configure the ApiRoot config in the web.config of the UI project, ensuring it points to the base url of the api project.
