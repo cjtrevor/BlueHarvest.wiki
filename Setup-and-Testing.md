@@ -10,3 +10,6 @@
 3. You will see a list of all the accounts that are assigned to this customer as well as their balances.
 4. Above the grid you are able to enter a decimal amount (+/-) to use as an initial account balance. Clicking on the new account button will create the account and add it to the list. Should an initial amount have been specified a transaction will also have been created against the account.
 5. There is a transaction link on the account grid that will show you the transactions relevant to an account. 
+
+### Troubleshooting
+1. If using a version of lower than VS 2019 you may run into a issue where .Netstandard 2.0 references are missing. This seem to be a known visual studio issue and can be resolved by adding `<ItemGroup><Reference Include="netstandard"/></ItemGroup>` to AccountManagement.Api.csproj.
