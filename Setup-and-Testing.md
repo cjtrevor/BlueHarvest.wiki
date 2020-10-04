@@ -12,4 +12,4 @@
 5. There is a transaction link on the account grid that will show you the transactions relevant to an account. 
 
 ### Troubleshooting
-1. If using a version of lower than VS 2019 you may run into a issue where .Netstandard 2.0 references are missing. This seem to be a known visual studio issue and can be resolved by adding `<ItemGroup><Reference Include="netstandard"/></ItemGroup>` to AccountManagement.Api.csproj.
+1. If using a version of Visual Studio lower than 2019 you may run into a issue where .Netstandard 2.0 references are missing. This seem to be a known visual studio issue and can be resolved by adding `<ItemGroup><Reference Include="netstandard"/></ItemGroup>` to AccountManagement.Api.csproj.
